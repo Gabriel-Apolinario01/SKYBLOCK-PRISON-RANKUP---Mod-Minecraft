@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "br.com.prisonrankup.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "MenuClickMixin",
+    "MenuInventoryMixin",
+    "BoundDropMixin",
+    "BoundActionMixin",
+    "IslandRespawnMixin",
+    "AzaleaGrowthMixin"
+  ],
+  "client": ["CreativeBoundItemsMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

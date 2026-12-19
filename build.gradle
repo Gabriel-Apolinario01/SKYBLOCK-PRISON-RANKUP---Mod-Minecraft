@@ -1,0 +1,42 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.146'
+}
+version = '1.0.0'
+group = 'br.com.prisonrankup'
+base { archivesName = 'sky-prison-neoforge-26.2' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+repositories { mavenCentral() }
+neoForge {
+    version = '26.2.0.82'
+    runs {
+        client { client(); gameDirectory = project.file('run-neoforge/client') }
+        server { server(); programArgument '--nogui'; gameDirectory = project.file('run-neoforge/server') }
+        gameTestServer {
+            type = 'gameTestServer'; gameDirectory = project.file('run-neoforge/gametest')
+            programArgument '--packs'; programArgument project.file('test-packs').absolutePath
+        }
+        configureEach {
+            systemProperty 'neoforge.enabledGameTestNamespaces', 'prisonrankup'
+            if (providers.gradleProperty('deepTestFilter').isPresent()) systemProperty 'prisonrankup.testFilter', providers.gradleProperty('deepTestFilter').get()
+            logLevel = org.slf4j.event.Level.INFO
+        }
+    }
+    mods { prisonrankup { sourceSet(sourceSets.main) } }
+}
+dependencies {
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.10.2'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.10.2'
+}
+tasks.named('test') { useJUnitPlatform() }
+tasks.named('processResources') {
+    exclude 'data/prisonrankup/schematics/spawn1.schem'
+    inputs.property 'mod_version', project.version
+    filesMatching('META-INF/neoforge.mods.toml') { expand mod_version: project.version }
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8'; options.compilerArgs += ['-Xmaxerrs','1000'] }
+tasks.withType(AbstractArchiveTask).configureEach { preserveFileTimestamps = false; reproducibleFileOrder = true }
+tasks.named('jar') {
+    from('LICENSE', 'THIRD_PARTY_NOTICES.md')
+    manifest { attributes 'Implementation-Version': project.version }
+}

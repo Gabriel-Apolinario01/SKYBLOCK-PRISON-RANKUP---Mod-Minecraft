@@ -1,0 +1,1 @@
+{"type": "minecraft:function", "function": "prisonrankup:lobbycertonpcswarpsandspawn", "environment": "minecraft:default", "structure": "prisonrankup:empty", "max_ticks": 60000}

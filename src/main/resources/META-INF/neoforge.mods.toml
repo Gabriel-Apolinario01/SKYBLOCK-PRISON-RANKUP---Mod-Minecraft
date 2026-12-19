@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+[[mods]]
+modId="prisonrankup"
+version="${mod_version}"
+displayName="Sky Prison"
+authors="Sky Prison contributors"
+description='''A singleplayer medieval Prison RPG. Use /prison start, then right-click your Sky Prison Menu star.'''
+[[dependencies.prisonrankup]]
+modId="neoforge"
+type="required"
+versionRange="[26.2.0.82,26.3)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.prisonrankup]]
+modId="minecraft"
+type="required"
+versionRange="[26.2]"
+ordering="NONE"
+side="BOTH"
+
+[[mixins]]
+config="prisonrankup.mixins.json"

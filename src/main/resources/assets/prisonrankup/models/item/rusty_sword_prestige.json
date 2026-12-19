@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "prisonrankup:item/rusty_sword_prestige"
+  }
+}

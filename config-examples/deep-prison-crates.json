@@ -1,0 +1,202 @@
+{
+  "revision": 2,
+  "tables": {
+    "common": [
+      {
+        "label": "$500",
+        "kind": "money",
+        "value": "",
+        "amount": 500,
+        "weight": 400
+      },
+      {
+        "label": "80 Tokens",
+        "kind": "tokens",
+        "value": "",
+        "amount": 80,
+        "weight": 300
+      },
+      {
+        "label": "60 Pickaxe XP",
+        "kind": "xp",
+        "value": "",
+        "amount": 60,
+        "weight": 150
+      },
+      {
+        "label": "16 Iron Ingots",
+        "kind": "item",
+        "value": "minecraft:iron_ingot",
+        "amount": 16,
+        "weight": 100
+      },
+      {
+        "label": "Apprentice Owl",
+        "kind": "pet",
+        "value": "xp:0",
+        "amount": 1,
+        "weight": 30
+      },
+      {
+        "label": "100 Tokens",
+        "kind": "tokens",
+        "value": "",
+        "amount": 100,
+        "weight": 19
+      },
+      {
+        "label": "Spring Trail",
+        "kind": "cosmetic",
+        "value": "trail_spring",
+        "amount": 1,
+        "weight": 1
+      }
+    ],
+    "epic": [
+      {
+        "label": "$8,000",
+        "kind": "money",
+        "value": "",
+        "amount": 8000,
+        "weight": 260
+      },
+      {
+        "label": "1,200 Tokens",
+        "kind": "tokens",
+        "value": "",
+        "amount": 1200,
+        "weight": 260
+      },
+      {
+        "label": "12 Gems",
+        "kind": "gems",
+        "value": "",
+        "amount": 12,
+        "weight": 200
+      },
+      {
+        "label": "5 Evolution Essence",
+        "kind": "essence",
+        "value": "",
+        "amount": 5,
+        "weight": 150
+      },
+      {
+        "label": "Grove Wisp • Rare",
+        "kind": "pet",
+        "value": "grove_wisp:1",
+        "amount": 1,
+        "weight": 80
+      },
+      {
+        "label": "Bone Spawner",
+        "kind": "spawner",
+        "value": "bone",
+        "amount": 1,
+        "weight": 49
+      },
+      {
+        "label": "Starlight Equipment Sparkle",
+        "kind": "cosmetic",
+        "value": "skin_starlight",
+        "amount": 1,
+        "weight": 1
+      }
+    ],
+    "legendary": [
+      {
+        "label": "$80,000",
+        "kind": "money",
+        "value": "",
+        "amount": 80000,
+        "weight": 250
+      },
+      {
+        "label": "8,000 Tokens",
+        "kind": "tokens",
+        "value": "",
+        "amount": 8000,
+        "weight": 240
+      },
+      {
+        "label": "60 Gems",
+        "kind": "gems",
+        "value": "",
+        "amount": 60,
+        "weight": 200
+      },
+      {
+        "label": "35 Evolution Essence",
+        "kind": "essence",
+        "value": "",
+        "amount": 35,
+        "weight": 160
+      },
+      {
+        "label": "Astral Drake • Epic",
+        "kind": "pet",
+        "value": "astral_drake:2",
+        "amount": 1,
+        "weight": 100
+      },
+      {
+        "label": "Nether Spawner",
+        "kind": "spawner",
+        "value": "nether",
+        "amount": 1,
+        "weight": 49
+      },
+      {
+        "label": "Royal Aura",
+        "kind": "cosmetic",
+        "value": "aura_royal",
+        "amount": 1,
+        "weight": 1
+      }
+    ],
+    "boss": [
+      {
+        "label": "2,000 Tokens",
+        "kind": "tokens",
+        "value": "",
+        "amount": 2000,
+        "weight": 440
+      },
+      {
+        "label": "8 Sword Evolution Essence",
+        "kind": "essence",
+        "value": "",
+        "amount": 8,
+        "weight": 250
+      },
+      {
+        "label": "Zombie Spawner",
+        "kind": "spawner",
+        "value": "goblin",
+        "amount": 1,
+        "weight": 180
+      },
+      {
+        "label": "Battle Raven • Rare",
+        "kind": "pet",
+        "value": "battle_raven:1",
+        "amount": 1,
+        "weight": 80
+      },
+      {
+        "label": "25 Gems",
+        "kind": "gems",
+        "value": "",
+        "amount": 25,
+        "weight": 49
+      },
+      {
+        "label": "Void Finisher",
+        "kind": "cosmetic",
+        "value": "kill_void",
+        "amount": 1,
+        "weight": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[65,)"
+license="MIT"
+[[mods]]
+modId="prisonrankup"
+version="1.0.0"
+displayName="Sky Prison"
+description="Sky Prison: mining, farming, evolving equipment and your own Skyblock island."
+[[dependencies.prisonrankup]]
+modId="forge"
+mandatory=true
+versionRange="[65.1.0,66)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.prisonrankup]]
+modId="minecraft"
+mandatory=true
+versionRange="[26.2]"
+ordering="NONE"
+side="BOTH"

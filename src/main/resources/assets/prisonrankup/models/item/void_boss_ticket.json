@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "prisonrankup:item/void_boss_ticket"
+  }
+}

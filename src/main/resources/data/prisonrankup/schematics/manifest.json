@@ -1,0 +1,860 @@
+[
+  {
+    "id": "mine_a",
+    "file": "basic-mine-a-schematic.schem",
+    "sha256": "11d91e53082afd5c8989b33b859bd0e5c0cad22ea8c95fb21a148563ba90cd9e",
+    "dimensions": [
+      98,
+      75,
+      95
+    ],
+    "dataVersion": 4903,
+    "nonAir": 135122,
+    "markers": [],
+    "pitMin": [
+      36,
+      1,
+      32
+    ],
+    "pitMax": [
+      66,
+      37,
+      62
+    ],
+    "arrival": [
+      51,
+      39,
+      30
+    ],
+    "arrivalYaw": 0
+  },
+  {
+    "id": "mine_b",
+    "file": "basic-mine-b-schematic.schem",
+    "sha256": "4fc28c829d2eb53ef864359f3f311e3a15dce80c61bfb50669f047f08cd1943b",
+    "dimensions": [
+      47,
+      62,
+      47
+    ],
+    "dataVersion": 4903,
+    "nonAir": 14939,
+    "markers": [],
+    "pitMin": [
+      8,
+      0,
+      8
+    ],
+    "pitMax": [
+      38,
+      41,
+      38
+    ],
+    "arrival": [
+      23,
+      43,
+      6
+    ],
+    "arrivalYaw": 0
+  },
+  {
+    "id": "mine_c",
+    "file": "basic-mine-c-schematic.schem",
+    "sha256": "f7112ae1e125cc666dab69cb0b1ed350edee4298437ba892ab29c9798b017105",
+    "dimensions": [
+      61,
+      76,
+      61
+    ],
+    "dataVersion": 4903,
+    "nonAir": 17367,
+    "markers": [],
+    "pitMin": [
+      14,
+      1,
+      14
+    ],
+    "pitMax": [
+      46,
+      61,
+      46
+    ],
+    "arrival": [
+      30,
+      63,
+      12
+    ],
+    "arrivalYaw": 0
+  },
+  {
+    "id": "mine_d",
+    "file": "basic-mine-d-schematic.schem",
+    "sha256": "b4b6b616e4acb7284c262370e931a79bf456d22528976fe2cac577908f1b07da",
+    "dimensions": [
+      51,
+      62,
+      51
+    ],
+    "dataVersion": 4903,
+    "nonAir": 12959,
+    "markers": [],
+    "pitMin": [
+      10,
+      1,
+      10
+    ],
+    "pitMax": [
+      40,
+      42,
+      40
+    ],
+    "arrival": [
+      25,
+      44,
+      8
+    ],
+    "arrivalYaw": 0
+  },
+  {
+    "id": "mine_e",
+    "file": "basic-mine-e-schematic.schem",
+    "sha256": "3ca59b1fdd2e800f632670c5419721dae91177631ea3e9d0c456b5b37402a204",
+    "dimensions": [
+      93,
+      77,
+      93
+    ],
+    "dataVersion": 4903,
+    "nonAir": 22139,
+    "markers": [],
+    "pitMin": [
+      31,
+      1,
+      31
+    ],
+    "pitMax": [
+      61,
+      42,
+      61
+    ],
+    "arrival": [
+      46,
+      44,
+      29
+    ],
+    "arrivalYaw": 0
+  },
+  {
+    "id": "mine_f",
+    "file": "basic-mine-f-schematic.schem",
+    "sha256": "733fc2cdcf123600c6caa5eb6878c4e1ac2ff3e170563af0d2c9afdacf901bb4",
+    "dimensions": [
+      101,
+      71,
+      101
+    ],
+    "dataVersion": 4903,
+    "nonAir": 27299,
+    "markers": [],
+    "pitMin": [
+      35,
+      1,
+      35
+    ],
+    "pitMax": [
+      65,
+      42,
+      65
+    ],
+    "arrival": [
+      50,
+      44,
+      33
+    ],
+    "arrivalYaw": 0
+  },
+  {
+    "id": "mine_g",
+    "file": "basic-mine-g-schematic.schem",
+    "sha256": "911100dbaaa0c89184ba259e64dd9176a9b63b696377a04ca36408182b8de8ab",
+    "dimensions": [
+      103,
+      101,
+      111
+    ],
+    "dataVersion": 4903,
+    "nonAir": 101214,
+    "markers": [],
+    "pitMin": [
+      39,
+      2,
+      41
+    ],
+    "pitMax": [
+      69,
+      43,
+      71
+    ],
+    "arrival": [
+      54,
+      45,
+      39
+    ],
+    "arrivalYaw": 0
+  },
+  {
+    "id": "mine_h",
+    "file": "basic-mine-h-schematic.schem",
+    "sha256": "00f7c3e25a6373b0da70b54484dd228d8e11d2b5eb421a77b588551864bda36e",
+    "dimensions": [
+      49,
+      62,
+      49
+    ],
+    "dataVersion": 4903,
+    "nonAir": 13751,
+    "markers": [],
+    "pitMin": [
+      9,
+      1,
+      9
+    ],
+    "pitMax": [
+      39,
+      42,
+      39
+    ],
+    "arrival": [
+      24,
+      44,
+      7
+    ],
+    "arrivalYaw": 0
+  },
+  {
+    "id": "mine_i",
+    "file": "basic-mine-i-schematic.schem",
+    "sha256": "90c79cbc5271b69c9eb7e4e3590bfc31339dbdcc6ef23d1a39d79d3d84a2864e",
+    "dimensions": [
+      83,
+      81,
+      83
+    ],
+    "dataVersion": 4903,
+    "nonAir": 62020,
+    "markers": [],
+    "pitMin": [
+      26,
+      1,
+      26
+    ],
+    "pitMax": [
+      56,
+      42,
+      56
+    ],
+    "arrival": [
+      41,
+      44,
+      24
+    ],
+    "arrivalYaw": 0
+  },
+  {
+    "id": "mine_j",
+    "file": "basic-mine-j-schematic.schem",
+    "sha256": "39aa334f9662dbc96522ffb3856317ae7e9be9ffc99c2ae86253097213d2c20e",
+    "dimensions": [
+      57,
+      88,
+      45
+    ],
+    "dataVersion": 4903,
+    "nonAir": 20634,
+    "markers": [],
+    "pitMin": [
+      9,
+      1,
+      9
+    ],
+    "pitMax": [
+      47,
+      62,
+      35
+    ],
+    "arrival": [
+      28,
+      64,
+      7
+    ],
+    "arrivalYaw": 0
+  },
+  {
+    "id": "mine_k",
+    "file": "basic-mine-k-schematic.schem",
+    "sha256": "044f92d82da2403730c036f2f6d85d7da0c7c51311c1ac863018f914b7dfea40",
+    "dimensions": [
+      49,
+      68,
+      49
+    ],
+    "dataVersion": 4903,
+    "nonAir": 14055,
+    "markers": [],
+    "pitMin": [
+      9,
+      1,
+      9
+    ],
+    "pitMax": [
+      39,
+      42,
+      39
+    ],
+    "arrival": [
+      24,
+      44,
+      7
+    ],
+    "arrivalYaw": 0
+  },
+  {
+    "id": "mine_l",
+    "file": "basic-mine-l-schematic.schem",
+    "sha256": "de0717b45ad90c4b51a92aeda052b601d26b58b97bb5e87fe2845f892fd7e58b",
+    "dimensions": [
+      81,
+      85,
+      77
+    ],
+    "dataVersion": 4903,
+    "nonAir": 72993,
+    "markers": [],
+    "pitMin": [
+      26,
+      1,
+      23
+    ],
+    "pitMax": [
+      56,
+      42,
+      53
+    ],
+    "arrival": [
+      41,
+      44,
+      21
+    ],
+    "arrivalYaw": 0
+  },
+  {
+    "id": "mine_m",
+    "file": "basic-mine-m-schematic.schem",
+    "sha256": "594d664ce18f633cf29a1a7eee1cc9ba186aad16e6205b89a8fe351a4f6f8a5c",
+    "dimensions": [
+      101,
+      90,
+      101
+    ],
+    "dataVersion": 4903,
+    "nonAir": 43178,
+    "markers": [],
+    "pitMin": [
+      35,
+      1,
+      35
+    ],
+    "pitMax": [
+      65,
+      42,
+      65
+    ],
+    "arrival": [
+      50,
+      44,
+      33
+    ],
+    "arrivalYaw": 0
+  },
+  {
+    "id": "mine_n",
+    "file": "basic-mine-n-schematic.schem",
+    "sha256": "b3e50e10df873dfccb1c9a973f5fbcbb546997ef225313cee3d2aacb53ce2dc4",
+    "dimensions": [
+      61,
+      71,
+      61
+    ],
+    "dataVersion": 4903,
+    "nonAir": 30803,
+    "markers": [],
+    "pitMin": [
+      15,
+      1,
+      15
+    ],
+    "pitMax": [
+      45,
+      42,
+      45
+    ],
+    "arrival": [
+      30,
+      44,
+      13
+    ],
+    "arrivalYaw": 0
+  },
+  {
+    "id": "mine_o",
+    "file": "basic-mine-o-schematic.schem",
+    "sha256": "c7115eda8ae2bdbe3326f9772b4601e124749e87b398e7a879ffac918677473e",
+    "dimensions": [
+      67,
+      117,
+      67
+    ],
+    "dataVersion": 4903,
+    "nonAir": 30355,
+    "markers": [],
+    "pitMin": [
+      19,
+      1,
+      19
+    ],
+    "pitMax": [
+      47,
+      43,
+      47
+    ],
+    "arrival": [
+      33,
+      45,
+      17
+    ],
+    "arrivalYaw": 0
+  },
+  {
+    "id": "mine_p",
+    "file": "basic-mine-p-schematic.schem",
+    "sha256": "3bf566cc6b084a8411155228da4ceddaa18aac373892df11c24cfb1b8ecd92af",
+    "dimensions": [
+      91,
+      85,
+      91
+    ],
+    "dataVersion": 4903,
+    "nonAir": 49795,
+    "markers": [],
+    "pitMin": [
+      31,
+      1,
+      31
+    ],
+    "pitMax": [
+      59,
+      43,
+      59
+    ],
+    "arrival": [
+      45,
+      45,
+      29
+    ],
+    "arrivalYaw": 0
+  },
+  {
+    "id": "mine_q",
+    "file": "basic-mine-q-schematic.schem",
+    "sha256": "bd33dd7abac4d6c8d3e179acce7de71ddc8b1343eb15484143945175037ab83e",
+    "dimensions": [
+      91,
+      69,
+      91
+    ],
+    "dataVersion": 4903,
+    "nonAir": 28911,
+    "markers": [],
+    "pitMin": [
+      30,
+      1,
+      30
+    ],
+    "pitMax": [
+      60,
+      42,
+      60
+    ],
+    "arrival": [
+      45,
+      44,
+      28
+    ],
+    "arrivalYaw": 0
+  },
+  {
+    "id": "mine_r",
+    "file": "basic-mine-r-schematic.schem",
+    "sha256": "30c08c986791f3c57307b107c0d3ad9a960aba40ee8af8ba1d31b1bcee684815",
+    "dimensions": [
+      75,
+      118,
+      75
+    ],
+    "dataVersion": 4903,
+    "nonAir": 41211,
+    "markers": [],
+    "pitMin": [
+      22,
+      1,
+      22
+    ],
+    "pitMax": [
+      52,
+      42,
+      52
+    ],
+    "arrival": [
+      37,
+      44,
+      20
+    ],
+    "arrivalYaw": 0
+  },
+  {
+    "id": "arena",
+    "file": "Boss_area.schem",
+    "sha256": "9ff0f5b47d6b6c252c81b0d1370e49b63d0588648577b4b90ecad317615da0bd",
+    "dimensions": [
+      93,
+      83,
+      93
+    ],
+    "dataVersion": 4903,
+    "nonAir": 89858,
+    "markers": [
+      {
+        "id": "arena",
+        "role": "arrival",
+        "position": [
+          4,
+          12,
+          44
+        ],
+        "yaw": 270.0
+      }
+    ]
+  },
+  {
+    "id": "plot",
+    "file": "plot1.schem",
+    "sha256": "5ffdee01d5ac54a762f05192ede07da3bd5e1a9ffb4c6da0b665b64658762ea9",
+    "dimensions": [
+      59,
+      137,
+      59
+    ],
+    "dataVersion": 4903,
+    "nonAir": 395100,
+    "markers": [
+      {
+        "id": "plot",
+        "role": "arrival",
+        "position": [
+          29,
+          129,
+          29
+        ],
+        "yaw": 0.0
+      }
+    ]
+  },
+  {
+    "id": "lobby",
+    "file": "LobbyCerto.schem",
+    "sha256": "f021af15ab429977673da1c4cce3fc86739d554ae92e5da1656185c446794eb2",
+    "dimensions": [
+      267,
+      115,
+      266
+    ],
+    "dataVersion": 4903,
+    "nonAir": 550880,
+    "markers": [
+      {
+        "id": "spawners",
+        "role": "arrival",
+        "position": [
+          100,
+          12,
+          188
+        ],
+        "yaw": 45.0
+      },
+      {
+        "id": "spawners",
+        "role": "npc",
+        "position": [
+          98,
+          12,
+          190
+        ],
+        "yaw": 225.0
+      },
+      {
+        "id": "plot",
+        "role": "arrival",
+        "position": [
+          129,
+          12,
+          191
+        ],
+        "yaw": 270.0
+      },
+      {
+        "id": "plot",
+        "role": "npc",
+        "position": [
+          131,
+          12,
+          191
+        ],
+        "yaw": 90.0
+      },
+      {
+        "id": "farms",
+        "role": "npc",
+        "position": [
+          116,
+          12,
+          205
+        ],
+        "yaw": 315.0
+      },
+      {
+        "id": "blacksmith",
+        "role": "arrival",
+        "position": [
+          127,
+          12,
+          205
+        ],
+        "yaw": 315.0
+      },
+      {
+        "id": "farms",
+        "role": "arrival",
+        "position": [
+          118,
+          12,
+          207
+        ],
+        "yaw": 135.0
+      },
+      {
+        "id": "blacksmith",
+        "role": "npc",
+        "position": [
+          129,
+          12,
+          207
+        ],
+        "yaw": 135.0
+      },
+      {
+        "id": "pets",
+        "role": "npc",
+        "position": [
+          92,
+          14,
+          118
+        ],
+        "yaw": 0.0
+      },
+      {
+        "id": "pets",
+        "role": "arrival",
+        "position": [
+          92,
+          14,
+          120
+        ],
+        "yaw": 180.0
+      },
+      {
+        "id": "archer",
+        "role": "npc",
+        "position": [
+          162,
+          14,
+          121
+        ],
+        "yaw": 45.0
+      },
+      {
+        "id": "archer",
+        "role": "arrival",
+        "position": [
+          160,
+          14,
+          123
+        ],
+        "yaw": 225.0
+      },
+      {
+        "id": "crates",
+        "role": "npc",
+        "position": [
+          102,
+          14,
+          141
+        ],
+        "yaw": 270.0
+      },
+      {
+        "id": "crates",
+        "role": "arrival",
+        "position": [
+          104,
+          14,
+          141
+        ],
+        "yaw": 90.0
+      },
+      {
+        "id": "shop",
+        "role": "arrival",
+        "position": [
+          130,
+          14,
+          141
+        ],
+        "yaw": 270.0
+      },
+      {
+        "id": "shop",
+        "role": "npc",
+        "position": [
+          132,
+          14,
+          141
+        ],
+        "yaw": 90.0
+      },
+      {
+        "id": "backpack",
+        "role": "arrival",
+        "position": [
+          164,
+          14,
+          142
+        ],
+        "yaw": 315.0
+      },
+      {
+        "id": "backpack",
+        "role": "npc",
+        "position": [
+          166,
+          14,
+          144
+        ],
+        "yaw": 135.0
+      },
+      {
+        "id": "quests",
+        "role": "arrival",
+        "position": [
+          140,
+          14,
+          155
+        ],
+        "yaw": 270.0
+      },
+      {
+        "id": "quests",
+        "role": "npc",
+        "position": [
+          142,
+          14,
+          155
+        ],
+        "yaw": 90.0
+      },
+      {
+        "id": "bosses",
+        "role": "arrival",
+        "position": [
+          100,
+          14,
+          157
+        ],
+        "yaw": 45.0
+      },
+      {
+        "id": "bosses",
+        "role": "npc",
+        "position": [
+          98,
+          14,
+          159
+        ],
+        "yaw": 225.0
+      },
+      {
+        "id": "lobby",
+        "role": "arrival",
+        "position": [
+          117,
+          16,
+          125
+        ],
+        "yaw": 0.0
+      },
+      {
+        "id": "rankup",
+        "role": "arrival",
+        "position": [
+          171,
+          20,
+          144
+        ],
+        "yaw": 270.0
+      },
+      {
+        "id": "rankup",
+        "role": "npc",
+        "position": [
+          172,
+          20,
+          144
+        ],
+        "yaw": 90.0
+      }
+    ]
+  },
+  {
+    "id": "island",
+    "file": "island1.schem",
+    "sha256": "bbbe284aad5c086bf1796612f87774e8f795460b63f5ce19384aaf74b4e3a242",
+    "dimensions": [
+      16,
+      19,
+      16
+    ],
+    "dataVersion": 4903,
+    "nonAir": 1664,
+    "markers": [
+      {
+        "id": "island",
+        "role": "arrival",
+        "position": [
+          7,
+          10,
+          7
+        ],
+        "yaw": 0
+      }
+    ]
+  }
+]
